@@ -14,3 +14,14 @@ if __name__ == '__main__':
     print_hi('PyCharm')
 
 # See PyCharm help at https://www.jetbrains.com/help/pycharm/
+def say_hi():
+    print("Hellooooo")
+
+
+def say_bye():
+    print("Byeeee")
+
+
+a = 909
+
+say_hi() if a == 99 else say_bye()
