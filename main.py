@@ -21,9 +21,6 @@ def say_hi():
 def say_bye():
     print("Byeeee")
 
-def say_by1e():
-    print("Byeeee")
-
 
 a = 909
 
